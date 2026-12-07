@@ -1,0 +1,6 @@
+# design.toringunnelldigital.com
+# STAGING: every page carries <meta name="robots" content="noindex">.
+# Crawling stays allowed so Google can actually see that tag.
+# At launch: remove the noindex meta tags and add a Sitemap line here.
+User-agent: *
+Allow: /

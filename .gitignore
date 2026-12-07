@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+# No heavy media in Git — screenshots and clips go to R2, video to Vimeo.
+*.mp4
+*.mov
+*.webm
