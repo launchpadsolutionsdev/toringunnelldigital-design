@@ -54,6 +54,8 @@ Planned: `/work/<slug>/` case study pages, a contact form (Formspree or Basin).
   Harbour, Northstar or Lightspeed: those hold client and donor data. The Northstar
   dashboard image is the fictional "Birchwood 50/50" demo from Northstar's own landing
   page (`src/client/public/landing/command-centre@2x.webp` in the `northstar` repo).
+  The Lightspeed image is the app's empty Ask Lightspeed screen, opened locally from
+  the `lightspeed` repo with no backend and no customer data.
 
 ## The six projects (facts from each repo's README)
 - **Selling Thunder Bay** (`sellingthunderbay`): real estate team site, sellingthunderbay.ca.
