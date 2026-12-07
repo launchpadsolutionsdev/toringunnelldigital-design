@@ -50,8 +50,10 @@ Planned: `/work/<slug>/` case study pages, a contact form (Formspree or Basin).
 - Project screenshots live in `images/work/` as WebP, 1200x750, under about 100 KB each.
   That is the only imagery allowed in Git. Anything heavier goes to Cloudflare R2; video
   goes to Vimeo. Never commit video.
-- Screenshots show public pages only (landing or sign-in screens). Never screenshot the
-  inside of Harbour, Northstar or Lightspeed: those hold client and donor data.
+- Screenshots show public pages or demo data only. Never screenshot a real tenant inside
+  Harbour, Northstar or Lightspeed: those hold client and donor data. The Northstar
+  dashboard image is the fictional "Birchwood 50/50" demo from Northstar's own landing
+  page (`src/client/public/landing/command-centre@2x.webp` in the `northstar` repo).
 
 ## The six projects (facts from each repo's README)
 - **Selling Thunder Bay** (`sellingthunderbay`): real estate team site, sellingthunderbay.ca.
