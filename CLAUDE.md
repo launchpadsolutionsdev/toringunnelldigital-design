@@ -38,13 +38,22 @@ back toward the wedding look (no paper/ink/brass palette, no serif, no square co
 
 ## Structure
 ```
-/index.html          Home: hero, work (Sites / Products), services, process, about, CTA
-/styles/style.css
+/index.html              Home: hero, work (Sites / Products), services, process, about, contact
+/work/<slug>/index.html  One case study per project (six today)
+/styles/style.css        All styles; case study styles are the last block
 /js/scripts.js
-/TGD_logo.svg, favicons
-/robots.txt
+/images/work/            <slug>.webp (card + case study hero), <slug>-2.webp, <slug>-3.webp
+/TGD_logo.svg, favicons, /robots.txt
 ```
-Planned: `/work/<slug>/` case study pages, a contact form (Formspree or Basin).
+- Case study pages share one layout: hero (title, summary, role/type/status), hero
+  screenshot, "What it needed", "What I built" list, two more screens, "Built with",
+  next project, contact band. Copy a neighbour to add a seventh.
+- The header, contact band and footer are repeated in every HTML file. A menu change
+  must be made in all seven. Pages under `/work/` use `../../` paths.
+- Homepage cards link to their case study; the live-site link lives on the case study.
+- Lightspeed wording, set by Torin: "Lightspeed has been acquired." Never name the buyer
+  or the price.
+- Planned: a contact form (Formspree or Basin).
 
 ## Media
 - Project screenshots live in `images/work/` as WebP, 1200x750, under about 100 KB each.
@@ -79,5 +88,4 @@ Planned: `/work/<slug>/` case study pages, a contact form (Formspree or Basin).
 
 ## Open items
 - Confirm each client is happy to be shown (Selling Thunder Bay, Cas).
-- Confirm whether the Lightspeed buyer and price can be stated publicly.
-- Case study pages (`/work/<slug>/`) and a contact form.
+- A contact form.
