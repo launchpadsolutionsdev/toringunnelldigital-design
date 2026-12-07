@@ -340,7 +340,7 @@ h2 { margin-top: 1.1rem; font-size: clamp(2.3rem, 5.6vw, 5.2rem); font-weight: 5
 .footer-links { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; font-weight: 500; font-size: .95rem; }
 .footer-links a { transition: color var(--dur) var(--ease); }
 .footer-links a:hover { color: var(--pop); }
-.wordmark { font-size: 14.1cqw; font-weight: 600; line-height: .86; letter-spacing: -.065em; white-space: nowrap; padding-top: 1.5rem; padding-bottom: .12em; }
+.wordmark { font-size: 14.1cqw; font-variation-settings: "opsz" 96; font-weight: 600; line-height: .86; letter-spacing: -.065em; white-space: nowrap; padding-top: 1.5rem; padding-bottom: .12em; }
 
 /* =============================== MOTION =============================== */
 .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--ease), transform .7s var(--ease); transition-delay: var(--delay, 0s); }
