@@ -47,8 +47,24 @@ back toward the wedding look (no paper/ink/brass palette, no serif, no square co
 Planned: `/work/<slug>/` case study pages, a contact form (Formspree or Basin).
 
 ## Media
-No heavy media in Git. Screenshots go to Cloudflare R2 and are referenced by URL;
-video goes to Vimeo. The work cards use drawn placeholders (`.mock`) until real screenshots exist.
+- Project screenshots live in `images/work/` as WebP, 1200x750, under about 100 KB each.
+  That is the only imagery allowed in Git. Anything heavier goes to Cloudflare R2; video
+  goes to Vimeo. Never commit video.
+- Screenshots show public pages only (landing or sign-in screens). Never screenshot the
+  inside of Harbour, Northstar or Lightspeed: those hold client and donor data.
+
+## The six projects (facts from each repo's README)
+- **Selling Thunder Bay** (`sellingthunderbay`): real estate team site, sellingthunderbay.ca.
+  Domain not cut over yet; preview is sellingthunderbay.onrender.com.
+- **Captured by Cas** (`capturedbycass`): wedding film site for Cassandra Carangi. Still a
+  `noindex` draft at capturedbycass.onrender.com.
+- **Torin Gunnell Digital** (`toringunnelldigital`): the wedding film site. Live.
+- **Lightspeed** (`lightspeed`): AI productivity suite for hospital lotteries and
+  charitable gaming. Sold; its Render site is suspended.
+- **Harbour** (`harbour`): private, knowledge-grounded AI workspaces for Canadian
+  nonprofits. Live at harbourapp.ca.
+- **Northstar** (`northstar`): analytics and operations for a charitable lottery program.
+  Invitation-only; pre-alpha.
 
 ## Hosting and launch
 - Render static site, deploys from `main`. Land every commit on `main`.
@@ -58,6 +74,6 @@ video goes to Vimeo. The work cards use drawn placeholders (`.mock`) until real 
   line in `robots.txt`; add the subdomain in Google Search Console.
 
 ## Open items
-- Confirm what Harbour and Northstar are, and whether each client can be named.
+- Confirm each client is happy to be shown (Selling Thunder Bay, Cas).
 - Confirm whether the Lightspeed buyer and price can be stated publicly.
-- Real screenshots for all six projects.
+- Case study pages (`/work/<slug>/`) and a contact form.

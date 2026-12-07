@@ -120,122 +120,91 @@
       </div>
     </header>
 
-    <!-- The drawings inside each card are illustrative stand-ins, and each card's
-         gradient (--panel) is a placeholder. Replace .mock with a real screenshot
-         (<picture>) when they exist. -->
+    <!-- Each card: a real screenshot (images/work/*.webp, 1200x750) in a browser frame,
+         on a gradient (--panel) picked from that project's own colours. -->
     <div class="work-grid" id="work-grid">
 
-      <article class="card card--7 reveal" data-kind="site" style="--panel:linear-gradient(135deg,#ff7e29,#e8509d); --mock-accent:linear-gradient(135deg,#ff7e29,#e8509d); --ink-on:#fff;">
+      <article class="card card--7 reveal" data-kind="site" style="--panel:linear-gradient(135deg,#1d3557,#e63946); --ink-on:#fff;">
         <div class="panel">
           <span class="panel-num">01</span>
-          <div class="mock mock--site" aria-hidden="true">
-            <div class="mock-bar"><i></i><i></i><i></i><b>sellingthunderbay</b></div>
-            <div class="mock-body">
-              <div class="m-row"><span class="m-h" style="width:62%"></span><span class="m-btn"></span></div>
-              <span class="m-p" style="width:44%"></span>
-              <div class="m-tiles"><span></span><span></span><span></span></div>
-            </div>
+          <div class="mock">
+            <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><b>sellingthunderbay.ca</b></div>
+            <img src="images/work/selling-thunder-bay.webp" alt="Selling Thunder Bay homepage: a real estate team site with an aerial photo of the Thunder Bay waterfront" width="1200" height="750" loading="lazy" decoding="async" />
           </div>
         </div>
         <div class="card-meta">
           <h3>Selling Thunder Bay</h3>
-          <p><span class="tag">Site</span><span class="tag">Real estate · RE/MAX</span></p>
+          <p><span class="tag">Site</span><span class="tag">Real estate team</span></p>
         </div>
       </article>
 
-      <article class="card card--5 reveal" data-kind="site" style="--panel:linear-gradient(160deg,#ffc6dc,#c9b8ff); --mock-accent:linear-gradient(160deg,#ff9cc2,#a98bff); --ink-on:#0a0a0a;">
+      <article class="card card--5 reveal" data-kind="site" style="--panel:linear-gradient(160deg,#f3dccb,#d9a7a0); --ink-on:#0a0a0a;">
         <div class="panel">
           <span class="panel-num">02</span>
-          <div class="mock mock--site mock--portrait" aria-hidden="true">
-            <div class="mock-bar"><i></i><i></i><i></i><b>cassandracarangi</b></div>
-            <div class="mock-body">
-              <span class="m-photo"></span>
-              <span class="m-h" style="width:70%"></span>
-              <span class="m-p" style="width:50%"></span>
-            </div>
+          <div class="mock">
+            <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><b>capturedbycas</b></div>
+            <img src="images/work/captured-by-cas.webp" alt="Captured by Cas homepage: a wedding film site with a bride sitting by a window" width="1200" height="750" loading="lazy" decoding="async" />
           </div>
         </div>
         <div class="card-meta">
-          <h3>Cassandra Carangi</h3>
-          <p><span class="tag">Site</span><span class="tag">Personal brand</span></p>
+          <h3>Captured by Cas</h3>
+          <p><span class="tag">Site</span><span class="tag">Wedding films</span></p>
         </div>
       </article>
 
-      <article class="card card--5 reveal" data-kind="site" style="--panel:linear-gradient(150deg,#1c1a17,#4a3d2b); --ink-on:#f4efe7; --mock-bg:#f4efe7; --mock-accent:linear-gradient(135deg,#2b2823,#9a7b4f);">
+      <article class="card card--5 reveal" data-kind="site" style="--panel:linear-gradient(150deg,#1c1a17,#6b5a40); --ink-on:#f4efe7;">
         <a class="panel" href="https://www.toringunnelldigital.com/" target="_blank" rel="noopener" aria-label="Torin Gunnell Digital — visit the live site">
-          <span class="panel-num">03</span>
-          <span class="panel-go" aria-hidden="true">Live site ↗</span>
-          <div class="mock mock--site mock--portrait" aria-hidden="true">
-            <div class="mock-bar"><i></i><i></i><i></i><b>toringunnelldigital.com</b></div>
-            <div class="mock-body">
-              <span class="m-photo"></span>
-              <span class="m-h" style="width:56%; margin-inline:auto"></span>
-              <span class="m-p" style="width:36%; margin-inline:auto"></span>
-            </div>
+          <span class="panel-num">03</span><span class="panel-go" aria-hidden="true">Live site ↗</span>
+          <div class="mock">
+            <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><b>toringunnelldigital.com</b></div>
+            <img src="images/work/torin-gunnell-digital.webp" alt="Torin Gunnell Digital homepage: a wedding film site with a full-screen film still" width="1200" height="750" loading="lazy" decoding="async" />
           </div>
         </a>
         <div class="card-meta">
           <h3>Torin Gunnell Digital</h3>
-          <p><span class="tag">Site</span><span class="tag">Wedding films · Design, build, footage</span></p>
+          <p><span class="tag">Site</span><span class="tag">Design, build &amp; footage</span></p>
         </div>
       </article>
 
-      <article class="card card--7 reveal" data-kind="product" style="--panel:linear-gradient(135deg,#ffd60a,#ff7e29); --mock-accent:linear-gradient(180deg,#ffb020,#ff7e29); --ink-on:#0a0a0a;">
+      <article class="card card--7 reveal" data-kind="product" style="--panel:linear-gradient(135deg,#7d4cff,#ff7e29); --ink-on:#fff;">
         <div class="panel">
           <span class="panel-num">04</span>
-          <div class="mock mock--app" aria-hidden="true">
-            <div class="mock-bar"><i></i><i></i><i></i><b>Lightspeed</b></div>
-            <div class="mock-body">
-              <div class="m-side"><span></span><span></span><span></span><span></span></div>
-              <div class="m-main">
-                <div class="m-stats"><span></span><span></span><span></span></div>
-                <div class="m-bars"><span style="height:38%"></span><span style="height:62%"></span><span style="height:48%"></span><span style="height:80%"></span><span style="height:66%"></span><span style="height:94%"></span><span style="height:72%"></span></div>
-              </div>
-            </div>
+          <div class="mock">
+            <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><b>Lightspeed</b></div>
+            <img src="images/work/lightspeed.webp" alt="Lightspeed landing page showing an AI assistant answering a customer order question" width="1200" height="750" loading="lazy" decoding="async" />
           </div>
         </div>
         <div class="card-meta">
           <h3>Lightspeed</h3>
-          <p><span class="tag">Product</span><span class="tag">Built &amp; sold</span></p>
+          <p><span class="tag">Product</span><span class="tag">AI tools for charitable gaming · Built &amp; sold</span></p>
         </div>
       </article>
 
-      <article class="card card--6 reveal" data-kind="product" style="--panel:linear-gradient(135deg,#0a84ff,#7d4cff); --mock-accent:linear-gradient(90deg,#0a84ff,#7d4cff); --ink-on:#fff;">
-        <div class="panel">
-          <span class="panel-num">05</span>
-          <div class="mock mock--app" aria-hidden="true">
-            <div class="mock-bar"><i></i><i></i><i></i><b>Harbour</b></div>
-            <div class="mock-body">
-              <div class="m-side"><span></span><span></span><span></span></div>
-              <div class="m-main">
-                <div class="m-rows"><span></span><span></span><span></span><span></span><span></span></div>
-              </div>
-            </div>
+      <article class="card card--6 reveal" data-kind="product" style="--panel:linear-gradient(135deg,#e9e2d3,#1f4d3f); --ink-on:#0a0a0a;">
+        <a class="panel" href="https://harbourapp.ca/" target="_blank" rel="noopener" aria-label="Harbour — visit the live site">
+          <span class="panel-num">05</span><span class="panel-go" aria-hidden="true">Live site ↗</span>
+          <div class="mock">
+            <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><b>harbourapp.ca</b></div>
+            <img src="images/work/harbour.webp" alt="Harbour landing page: a private AI workspace for Canadian nonprofits" width="1200" height="750" loading="lazy" decoding="async" />
           </div>
-        </div>
+        </a>
         <div class="card-meta">
           <h3>Harbour</h3>
-          <p><span class="tag">Product</span><span class="tag">Custom software</span></p>
+          <p><span class="tag">Product</span><span class="tag">AI workspace for nonprofits</span></p>
         </div>
       </article>
 
-      <article class="card card--6 reveal" data-kind="product" style="--panel:linear-gradient(135deg,#7ef0c1,#0a84ff); --mock-accent:linear-gradient(90deg,#35d6a4,#0a84ff); --ink-on:#0a0a0a;">
+      <article class="card card--6 reveal" data-kind="product" style="--panel:linear-gradient(135deg,#0b1437,#18c7a6 60%,#a24bff); --ink-on:#fff;">
         <div class="panel">
           <span class="panel-num">06</span>
-          <div class="mock mock--app" aria-hidden="true">
-            <div class="mock-bar"><i></i><i></i><i></i><b>Northstar</b></div>
-            <div class="mock-body">
-              <div class="m-side"><span></span><span></span><span></span></div>
-              <div class="m-main">
-                <div class="m-stats"><span></span><span></span></div>
-                <div class="m-rows"><span></span><span></span><span></span></div>
-              </div>
-            </div>
+          <div class="mock">
+            <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><b>Northstar</b></div>
+            <img src="images/work/northstar.webp" alt="Northstar sign-in screen over a night sky with northern lights" width="1200" height="750" loading="lazy" decoding="async" />
           </div>
         </div>
         <div class="card-meta">
           <h3>Northstar</h3>
-          <p><span class="tag">Product</span><span class="tag">Custom software</span></p>
+          <p><span class="tag">Product</span><span class="tag">Lottery program analytics</span></p>
         </div>
       </article>
 
