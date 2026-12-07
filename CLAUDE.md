@@ -77,7 +77,8 @@ back toward the wedding look (no paper/ink/brass palette, no serif, no square co
 - **Harbour** (`harbour`): private, knowledge-grounded AI workspaces for Canadian
   nonprofits. Live at harbourapp.ca.
 - **Northstar** (`northstar`): analytics and operations for a charitable lottery program.
-  Invitation-only; pre-alpha.
+  An internal tool for the Thunder Bay Regional Health Sciences Foundation (named at
+  Torin's request). Invitation-only. Only ever show its demo data.
 
 ## Hosting and launch
 - Render static site, deploys from `main`. Land every commit on `main`.
