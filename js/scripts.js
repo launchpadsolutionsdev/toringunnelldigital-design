@@ -21,7 +21,7 @@
     burger.addEventListener('click', function () { setMenu(menu.hidden); });
     menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
-    window.addEventListener('resize', function () { if (window.innerWidth > 960) setMenu(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 1000) setMenu(false); });
   }
 
   /* ---- Header: hide on scroll down, show on scroll up ---- */
@@ -34,6 +34,34 @@
     }
     lastY = y;
   }, { passive: true });
+
+  /* ---- Thunder Bay local time in the hero ---- */
+  var clock = document.getElementById('clock');
+  function tick() {
+    try {
+      clock.textContent = '· ' + new Date().toLocaleTimeString('en-CA', { timeZone: 'America/Toronto', hour: 'numeric', minute: '2-digit' });
+    } catch (e) { /* older browsers: leave it blank */ }
+  }
+  if (clock) { tick(); setInterval(tick, 30000); }
+
+  /* ---- Work filter (All / Sites / Products) ---- */
+  var grid = document.getElementById('work-grid');
+  var filters = document.querySelectorAll('[data-filter]');
+  filters.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var kind = btn.getAttribute('data-filter');
+      filters.forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle('is-active', on);
+        b.setAttribute('aria-pressed', String(on));
+      });
+      grid.classList.toggle('is-filtered', kind !== 'all');
+      grid.querySelectorAll('.card').forEach(function (card) {
+        card.hidden = kind !== 'all' && card.getAttribute('data-kind') !== kind;
+        card.classList.add('is-in');
+      });
+    });
+  });
 
   /* ---- Fade-in on scroll (staggered inside [data-stagger]) ---- */
   var items = document.querySelectorAll('.reveal');

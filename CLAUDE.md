@@ -19,15 +19,22 @@ needs his action outside the editor (DNS, Render dashboard).
 - Only state facts Torin has confirmed. Do not invent client results, numbers or quotes.
 - Get client permission before naming a client or showing their work.
 
-## Design system (the wedding site's ingredients, inverted)
-- Background `#1c1a17` (ink), text `#f4efe7` (paper), brass accent `#b8976a` on dark
-  (`#9a7b4f` on the paper CTA band). Brass stays a whisper: italics, numerals, hairlines.
-- Jost (300/400/500) leads for headings and UI. Cormorant Garamond italic is the accent
-  for the emotional half of a headline only.
-- Square corners, hairline rules, no drop shadows. Client work supplies the colour.
-- Motion: fade/translate on scroll, header hides on scroll down. `cubic-bezier(.4,0,.2,1)`,
-  about .4s. Respect `prefers-reduced-motion`.
-- One paper band per page (the closing CTA).
+## Design system (deliberately unlike the wedding site)
+Torin asked for white space, a more creative feel and colourful gradients. Do not drift
+back toward the wedding look (no paper/ink/brass palette, no serif, no square corners).
+- **White** `#ffffff` background, near-black `#0a0a0a` text, lots of empty space.
+- **Signature gradient** blue `#0a84ff` → violet `#7d4cff` → pink `#e8509d` → orange
+  `#ff7e29` (`--grad`). Used on: one word per headline (`.grad-text`), the soft blurred
+  glow behind the hero and contact sections (`.glow`), dots, hover states, the footer
+  wordmark. Each work card gets its own two-colour gradient (`--panel`).
+- Body text always sits on white or near-white; never put small text on a strong gradient.
+- **Type:** Bricolage Grotesque for everything (headings weight 500, tight tracking),
+  DM Mono for small uppercase labels and tags.
+- **Shapes:** pill buttons, rounded cards (`--radius`), hairline `#e7e7e7` rules.
+- **Motion:** playful but light: marquee, spinning badge, drifting glow, cards that
+  straighten on hover, fade-up on scroll. All of it stops under `prefers-reduced-motion`.
+- The window drawings in the work cards (`.mock`) are illustrative placeholders until
+  real screenshots exist.
 
 ## Structure
 ```
@@ -41,8 +48,7 @@ Planned: `/work/<slug>/` case study pages, a contact form (Formspree or Basin).
 
 ## Media
 No heavy media in Git. Screenshots go to Cloudflare R2 and are referenced by URL;
-video goes to Vimeo. The work tiles are typographic placeholders (`.poster`) until
-real screenshots exist.
+video goes to Vimeo. The work cards use drawn placeholders (`.mock`) until real screenshots exist.
 
 ## Hosting and launch
 - Render static site, deploys from `main`. Land every commit on `main`.
